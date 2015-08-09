@@ -23,7 +23,11 @@ network={
 
 Tip: You can grab the connected network's password on MacOS under the `System` section of `Keychain Access`.
 
-Finally, unplug the LAN cable and reboot!
+Finally, unplug the LAN cable and reboot:
+
+```bash
+sudo reboot
+```
 
 Tip: Once restarted, you'll need the Pi's new IP address to SSH back in. You can find this using the following:
 
