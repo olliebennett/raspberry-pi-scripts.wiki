@@ -1,0 +1,32 @@
+# WiFi
+
+Based on [RaspberryPi.org Configuration Docs](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md)
+
+## Installation
+
+Connect the Pi (via LAN), and SSH in.
+
+Open the wpa-supplicant configuration file in nano:
+
+```bash
+sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
+```
+
+Go to the bottom of the file and add the following:
+
+```
+network={
+    ssid="your wifi network SSID"
+    psk="your wifi network password"
+}
+```
+
+Unplug the LAN cable and reboot!
+
+Find the Raspberry Pi's IP address using
+
+```bash
+arp -a
+```
+
+You'll need this new IP to SSH back in!
