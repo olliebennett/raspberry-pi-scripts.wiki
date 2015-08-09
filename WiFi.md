@@ -21,12 +21,12 @@ network={
 }
 ```
 
-Unplug the LAN cable and reboot!
+Tip: You can grab the connected network's password on MacOS under the `System` section of `Keychain Access`.
 
-Find the Raspberry Pi's IP address using
+Finally, unplug the LAN cable and reboot!
+
+Tip: Once restarted, you'll need the Pi's new IP address to SSH back in. You can find this using the following:
 
 ```bash
 arp -a
 ```
-
-You'll need this new IP to SSH back in!
