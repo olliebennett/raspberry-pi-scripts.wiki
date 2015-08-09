@@ -23,7 +23,7 @@ network={
 
 Tip: You can grab the connected network's password on MacOS under the `System` section of `Keychain Access`.
 
-Finally, unplug the LAN cable and reboot:
+Finally, reboot and unplug the LAN cable:
 
 ```bash
 sudo reboot
