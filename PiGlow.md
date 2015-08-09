@@ -47,18 +47,18 @@ Enable I2C driver modules
 
 1. Select `Advanced Options` and then choose `I2C` with the keyboard's up/down keys. Enable the I2C interface and kernel module when prompted, and you'll be prompted to reboot the Pi when finishing.
 
-## Test
+## Python Module
+
+We'll use the [PyGlow](https://github.com/benleb/PyGlow) python module.
 
 ```bash
-mkdir piglow && cd $_
+git clone https://github.com/benleb/PyGlow
 ```
 
-```bash
-wget http://goo.gl/zQ3CHB -O PyGlow.py --no-check-certificate
-wget http://goo.gl/18fwzn -O test.py --no-check-certificate
-```
+Move/copy examples out of their directory to run them
 
 ```bash
+mv examples/test.py .
 sudo python test.py
 ```
 
