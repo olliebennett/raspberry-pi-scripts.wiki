@@ -31,3 +31,7 @@ Run it!
 export LD_LIBRARY_PATH=.
 ./mjpg_streamer -o "output_http.so -w ./www" -i "input_raspicam.so -x 640 -y 480 -fps 30"
 ```
+
+View it!
+
+http://raspberrypi.local:8080/stream.html
