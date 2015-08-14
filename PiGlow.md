@@ -63,3 +63,9 @@ sudo python test.py
 ```
 
 It should ask you to enter a series of colour values.
+
+Note that for the `cpy.py` example, you'll need `psutil`:
+
+```
+sudo apt-get install python-psutil
+```
